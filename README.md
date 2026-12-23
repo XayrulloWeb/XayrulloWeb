@@ -1,96 +1,66 @@
-<!-- =========================
-        XAYRULLO README
-========================== -->
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=2F81F7&center=true&vCenter=true&width=800&lines=Hi+there,+I'm+Xayrullo+Raxmonberganov+👋;Frontend-Focused+Full+Stack+Developer;I+build+clean,+practical+web+products;Welcome+to+my+GitHub+space!" alt="Typing SVG" />
-</div>
-
-<p align="center">
-  <b>Turning coffee into clean code and complex problems into elegant solutions.</b><br/>
-  <i>Based in Uzbekistan 🇺🇿</i>
-</p>
-
 <div align="center">
 
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XayrulloWeb)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xayrullo-raxmonberganov-89bbab343/)
-  [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Xayrusha)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xayrulloweb@gmail.com)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/xayrullo01_02/)
+# Hi, I'm Xayrullo Raxmonberganov 👋
+
+**Frontend-focused full-stack developer · Computer Engineering student · Uzbekistan 🇺🇿**
+
+I build practical web applications, expressive interfaces and real-time systems.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XayrulloWeb)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xayrullo-raxmonberganov-89bbab343/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Xayrusha)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xayrulloweb@gmail.com)
 
 </div>
 
+## About me
+
+- I study Computer Engineering and work on end-to-end web applications, from interface design to APIs and data models.
+- I have a strong interest in interactive UI, application architecture, real-time communication and educational technology.
+- I am developing my experience with TypeScript, Next.js and more maintainable software architecture.
+- I enjoy turning practical problems into useful digital products.
+
+## Technologies
+
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=XayrulloWeb&style=flat-square&color=2F81F7&label=Profile+Views" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/XayrulloWeb?style=flat-square&color=2F81F7&label=Followers" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/XayrulloWeb?style=flat-square&color=2F81F7&label=Stars" alt="Stars" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,nodejs,express,postgres,prisma,git,github,ts,next&perline=7" alt="Technology icons" />
 </div>
 
----
+| Area | Technologies I work with |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, React, Tailwind CSS, Vite |
+| Backend and data | Node.js, Express, PostgreSQL, Prisma |
+| Realtime and interface tooling | Socket.IO, maps, animation, PWA |
+| Currently exploring | TypeScript, Next.js, system architecture |
 
-## 👨‍💻 About Me
+## Selected public repositories
 
-I’m a Full Stack Developer heavily focused on the **Frontend**. I don't just write code; I take projects from a raw idea to a fully deployed, production-ready product. 
+| Project | Focus |
+| --- | --- |
+| [WordPing](https://github.com/XayrulloWeb/WordPing) | Team-built Telegram/web vocabulary practice application with quizzes and spaced repetition. |
+| [UZEX Observatory](https://github.com/XayrulloWeb/uzex) | Team-built market data visualization and analytical interface. |
+| [Finance Empire](https://github.com/XayrulloWeb/finance-full) | Personal finance application with budgets, accounts, goals and debt tracking. |
+| [FilmZone Pro](https://github.com/XayrulloWeb/FilmZone-Pro) | Movie-focused web application with a React interface and backend code. |
+| [IoT Monitoring](https://github.com/XayrulloWeb/iot-monitoring) | Sensor monitoring interface and map-based data visualization. |
+| [Developer Portfolio](https://github.com/XayrulloWeb/portfolio) | Animated React portfolio and project showcase. |
 
-- 🎯 **My Focus:** Clean UI, reusable frontend architecture, and fast user interfaces.
-- 🛠 **My Superpower:** End-to-end delivery (from React/Tailwind frontend to Express/PostgreSQL backend, server setup, and domain configuration).
-- 🌱 **Currently Leveling Up:** `TypeScript`, `Next.js`, and Advanced System Architecture.
-- ⚡ **Fun Fact:** I love building real-world platforms that people actually use.
+The links lead to source repositories; they are not promises of live deployments. Some projects are collaborative and individual responsibilities vary by project.
 
----
-
-## 🚀 Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,ts,next,nodejs,express,postgres,prisma,git,github,vscode,linux&perline=14" alt="My Skills" />
-</div>
-
-<br/>
-
-| **Frontend** | React, Vite, Tailwind CSS, JavaScript |
-| :--- | :--- |
-| **Backend & DB** | Node.js, Express.js, PostgreSQL, Prisma |
-| **Tools & Extras** | Zustand, Socket.IO, MapLibre, Recharts, Git, PWA |
-
----
-
-## 💼 Featured Projects
-
-Here are some of the standout products I've built and managed:
-
-### 🎬 [FilmZone](#) *(Independent Project)*
-> A complete movie-focused web platform. Built, deployed, and managed entirely by me.
-> * **Tech:** React, Vite, Tailwind CSS, Express, PostgreSQL
-> * **Highlights:** Seamless video player integration, responsive UI, full server & domain deployment.
-> * 🔗 [Live Demo](#) | [Source Code](#)
-
-### 💰 [Finance Empire](#)
-> A comprehensive personal finance SaaS for tracking budgets, debts, and goals.
-> * **Tech:** React, Tailwind CSS, Express, PostgreSQL, Prisma
-> * **Highlights:** Interactive dashboards, analytics generation, robust database architecture.
-> * 🔗 [Live Demo](#) | [Source Code](#)
-
-### 🚨 [Emergency Monitoring System](#)
-> A real-time, map-based multi-level alert platform for incident management.
-> * **Tech:** React, Express, PostgreSQL, Socket.IO, MapLibre GL
-> * **Highlights:** Live WebSockets monitoring, interactive map UI, role-based access control.
-> * 🔗 [Live Demo](#) | [Source Code](#)
-
-*(Note: Replace the `#` links above with your actual URLs!)*
-
----
-
-## 📊 GitHub Analytics
+## GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=XayrulloWeb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Xayrullo's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XayrulloWeb&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+[![Followers](https://img.shields.io/github/followers/XayrulloWeb?style=for-the-badge&label=Followers&color=2F81F7)](https://github.com/XayrulloWeb?tab=followers)
+[![Repositories](https://img.shields.io/badge/View-Public_repositories-2F81F7?style=for-the-badge)](https://github.com/XayrulloWeb?tab=repositories&type=public)
+
 </div>
 
 ---
 
 <div align="center">
-  <i>"Building web products that are clean, useful, and ready for the real world."</i><br><br>
-  <b><a href="mailto:xayrulloweb@gmail.com">Let's build something amazing together! 🚀</a></b>
+
+**Interested in useful software, strong frontend design and thoughtful engineering.**
+
+[Get in touch](mailto:xayrulloweb@gmail.com) · [See more on GitHub](https://github.com/XayrulloWeb?tab=repositories)
+
 </div>
