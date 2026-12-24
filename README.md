@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-dark-minimal.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/identity-light-minimal.svg">
-  <img width="900" alt="Xayrullo Raxmonberganov — Software, Research, Education" src="./assets/identity-light-minimal.svg">
-</picture>
+<h1 align="center">Xayrullo Raxmonberganov</h1>
 
 <div align="center">
 
@@ -14,19 +10,38 @@ I design and build web applications that connect real-world problems with usable
 
 </div>
 
-## Research & recognition
+## About & recognition
 
-- **2nd place** — National AI Hackathon, Entrepreneurship track, Khorezm regional stage (team DNK CODE, 2026).
-- **8 conference papers**, including 3 sole-authored papers, across computing and engineering.
-- **Co-author of registered software** — Zakovat brain ring system (DGU42680, 2024).
+<table>
+<tr>
+<td align="center" width="33%"><h2>8</h2>Conference papers<br/><sub>3 sole-authored</sub></td>
+<td align="center" width="33%"><h2>2nd</h2>National AI Hackathon<br/><sub>Khorezm regional stage · 2026</sub></td>
+<td align="center" width="33%"><h2>1.5 yrs</h2>Engineering experience<br/><sub>Software development</sub></td>
+</tr>
+</table>
 
-## Selected projects
+- National AI Hackathon — Entrepreneurship track, team DNK CODE.
+- Co-author of registered software — Zakovat brain ring system (DGU42680, 2024).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-dark-minimal.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/selected-work-light-minimal.svg">
-  <img width="900" alt="Selected projects: WordPing, UZEX Observatory and IoT Monitoring" src="./assets/selected-work-light-minimal.svg">
-</picture>
+## Tech stack
+
+<p align="center">
+<img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;perline=7"/>
+</p>
+<p align="center">
+<img alt="Node.js, Express, PostgreSQL, Prisma, Git, Three.js, Arduino" src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,git,threejs,arduino&amp;perline=7"/>
+</p>
+
+| Focus | Tools |
+| :--- | :--- |
+| Interfaces | HTML, CSS/SCSS, JavaScript, React, Tailwind CSS |
+| Services & data | Node.js, Express, REST APIs, PostgreSQL, Prisma |
+| Connected systems | WebSocket, Socket.IO, MQTT, ESP32, Arduino |
+| Interactive graphics | Three.js, GSAP |
+| Developing further | TypeScript, Next.js, NestJS, Docker, Linux |
+
+
+## Featured projects
 
 **[WordPing ↗](https://github.com/XayrulloWeb/WordPing)**  
 A collaborative Telegram learning product combining spaced repetition, quizzes and a Mini App.  
@@ -42,6 +57,19 @@ A sensor-monitoring frontend with interactive maps, equipment status and real-ti
 
 *Source repositories; collaborative projects are identified above.*
 
+
+
+### More public projects
+
+| Project | Repository |
+| :--- | :--- |
+| School Typing Platform | [View source](https://github.com/XayrulloWeb/school-typing-platform) |
+| Drone Animation | [View source](https://github.com/XayrulloWeb/drone-animation) |
+| Boiler Presentation | [View source](https://github.com/XayrulloWeb/boiler-presentation) |
+| Mini Zoom | [View source](https://github.com/XayrulloWeb/mini-zoom) |
+| FilmZone Pro | [View source](https://github.com/XayrulloWeb/FilmZone-Pro) |
+| Finance Full | [View source](https://github.com/XayrulloWeb/finance-full) |
+
 ## Experience & education
 
 | Period | Experience |
@@ -51,20 +79,7 @@ A sensor-monitoring frontend with interactive maps, equipment status and real-ti
 | Apr 2024 — Jun 2025 | Category I software engineer, TUIT Urgench branch |
 | 2023 — expected 2027 | Computer Engineering, TUIT Urgench branch → Urgench State University |
 
-## Technical stack
-
-| Focus | Tools |
-| :--- | :--- |
-| Interfaces | HTML, CSS/SCSS, JavaScript, React, Tailwind CSS |
-| Services & data | Node.js, Express, REST APIs, PostgreSQL, Prisma |
-| Connected systems | WebSocket, Socket.IO, MQTT, ESP32, Arduino |
-| Interactive graphics | Three.js, GSAP |
-| Developing further | TypeScript, Next.js, NestJS, Docker, Linux |
 
 ---
 
-<div align="center">
-
-[Explore all public repositories →](https://github.com/XayrulloWeb?tab=repositories)
-
-</div>
+<p align="center"><a href="https://github.com/XayrulloWeb?tab=repositories">Explore all public repositories →</a></p>
