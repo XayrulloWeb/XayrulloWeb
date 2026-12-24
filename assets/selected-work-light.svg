@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="194" viewBox="0 0 900 194" role="img" aria-label="Illustration of vocabulary reviews, historical market data and sensor telemetry"><title>Illustration of vocabulary reviews, historical market data and sensor telemetry</title><rect width="900" height="194" rx="5" fill="#F4F0E7"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#1A2728">
+<path d="M30 34H870M30 149H870M300 34V149M600 34V149" stroke="#BBBFB7" stroke-width="1"/>
+<text x="30" y="22" font-size="11" letter-spacing="2.2" font-weight="bold" fill="#546364">THREE SYSTEMS / ONE PRACTICE</text><text x="870" y="22" text-anchor="end" font-size="11" letter-spacing="1.2" fill="#546364">CONCEPTUAL DIAGRAMS</text>
+<g transform="translate(30 45)">
+<rect x="4" y="13" width="63" height="76" rx="5" fill="#E7DED0" stroke="#BBBFB7"/>
+<rect x="14" y="4" width="63" height="76" rx="5" fill="#F4F0E7" stroke="#1A2728" stroke-width="1.4"/>
+<text x="45" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-style="italic" fill="#B7492A">Aa</text>
+<path d="M24 51H66M24 60H56" stroke="#546364" stroke-width="1.5"/>
+<path d="M99 35H139Q158 35 158 54V63H199M192 58L199 63L192 68" fill="none" stroke="#B7492A" stroke-width="2"/>
+<circle cx="101" cy="35" r="5" fill="#B7492A"/><circle cx="158" cy="63" r="5" fill="#B7492A"/>
+<text x="105" y="22" font-size="11" fill="#546364">learn</text><text x="178" y="51" font-size="11" fill="#546364">review</text>
+<path d="M101 83H199" stroke="#BBBFB7" stroke-width="1.5" stroke-dasharray="3 4"/>
+</g>
+<g transform="translate(329 45)">
+<path d="M6 88H228M6 88V5" fill="none" stroke="#BBBFB7"/>
+<rect x="15" y="69" width="13" height="19" fill="#546364" opacity="0.55"/><rect x="37" y="48" width="13" height="40" fill="#546364" opacity="0.55"/><rect x="59" y="61" width="13" height="27" fill="#546364" opacity="0.55"/><rect x="81" y="35" width="13" height="53" fill="#546364" opacity="0.55"/><rect x="103" y="48" width="13" height="40" fill="#546364" opacity="0.55"/><rect x="125" y="15" width="13" height="73" fill="#546364" opacity="0.55"/><rect x="147" y="40" width="13" height="48" fill="#546364" opacity="0.55"/><rect x="169" y="23" width="13" height="65" fill="#546364" opacity="0.55"/><rect x="191" y="3" width="13" height="85" fill="#B7492A" opacity="1"/>
+<path d="M21 60L43 45L65 58L87 32L109 45L131 17L153 37L175 26L197 6" fill="none" stroke="#1A2728" stroke-width="2"/>
+</g><g transform="translate(630 45)">
+<path d="M0 28H37V7M37 28V56H70M37 56V83H0" stroke="#BBBFB7" stroke-width="1.5" fill="none"/>
+<g stroke="#B7492A" stroke-width="1.6" fill="#F4F0E7"><circle cx="0" cy="28" r="5"/><circle cx="37" cy="7" r="5"/><circle cx="0" cy="83" r="5"/><circle cx="70" cy="56" r="7"/></g>
+<path d="M77 56H96L108 36L119 72L135 24L147 56H225" fill="none" stroke="#B7492A" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M96 88H225" stroke="#BBBFB7"/>
+</g>
+<text x="30" y="174" fill="#B7492A" font-size="12" font-weight="700">01</text><text x="58" y="174" font-weight="700" font-size="14">WordPing</text>
+<text x="329" y="174" fill="#B7492A" font-size="12" font-weight="700">02</text><text x="357" y="174" font-weight="700" font-size="14">UZEX Observatory</text>
+<text x="630" y="174" fill="#B7492A" font-size="12" font-weight="700">03</text><text x="658" y="174" font-weight="700" font-size="14">IoT Monitoring</text>
+</g></svg>
