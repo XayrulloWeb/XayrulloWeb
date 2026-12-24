@@ -4,24 +4,28 @@
   <img width="900" alt="Xayrullo Raxmonberganov — Software, Research, Education" src="./assets/identity-light.svg">
 </picture>
 
+<div align="center">
+
 **Full-stack developer · Informatics teacher · Computer Engineering student**
 
 I design and build web applications that connect real-world problems with usable interfaces, APIs and real-time data. My work brings together software development, education and applied research.
 
 [LinkedIn](https://www.linkedin.com/in/xayrullo-raxmonberganov-89bbab343/) &nbsp; / &nbsp; [Telegram](https://t.me/Xayrusha) &nbsp; / &nbsp; [Email](mailto:xayrulloweb@gmail.com)
 
-**Research & recognition**
+</div>
+
+## Research & recognition
 
 - **2nd place** — National AI Hackathon, Entrepreneurship track, Khorezm regional stage (team DNK CODE, 2026).
 - **8 conference papers**, including 3 sole-authored papers, across computing and engineering.
 - **Co-author of registered software** — Zakovat brain ring system (DGU42680, 2024).
 
-## 01 / Work in focus
+## Selected projects
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/selected-work-light.svg">
-  <img width="900" alt="Conceptual diagrams: WordPing vocabulary practice, UZEX analytics and IoT monitoring" src="./assets/selected-work-light.svg">
+  <img width="900" alt="Selected projects: WordPing, UZEX Observatory and IoT Monitoring" src="./assets/selected-work-light.svg">
 </picture>
 
 **[WordPing ↗](https://github.com/XayrulloWeb/WordPing)**  
@@ -36,9 +40,9 @@ A team project for exploring 500,000 synthetic historical commodity-market trans
 A sensor-monitoring frontend with interactive maps, equipment status and real-time telemetry.  
 `React` · `Socket.IO` · `MapLibre`
 
-These are source repositories, not claims of live deployments. Project responsibilities vary; collaborative work is identified above.
+*Source repositories; collaborative projects are identified above.*
 
-## 02 / Where I come from
+## Experience & education
 
 | Period | Experience |
 | :--- | :--- |
@@ -47,7 +51,7 @@ These are source repositories, not claims of live deployments. Project responsib
 | Apr 2024 — Jun 2025 | Category I software engineer, TUIT Urgench branch |
 | 2023 — expected 2027 | Computer Engineering, TUIT Urgench branch → Urgench State University |
 
-## 03 / Engineering practice
+## Technical stack
 
 | Focus | Tools |
 | :--- | :--- |
@@ -59,5 +63,8 @@ These are source repositories, not claims of live deployments. Project responsib
 
 ---
 
-**Interested in software engineering, human-centered interfaces and connected systems.**  
-[Explore my public repositories →](https://github.com/XayrulloWeb?tab=repositories)
+<div align="center">
+
+[Explore all public repositories →](https://github.com/XayrulloWeb?tab=repositories)
+
+</div>
