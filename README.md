@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/identity-light.svg">
-  <img width="900" alt="Xayrullo Raxmonberganov — Software, Research, Education" src="./assets/identity-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity-dark-minimal.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/identity-light-minimal.svg">
+  <img width="900" alt="Xayrullo Raxmonberganov — Software, Research, Education" src="./assets/identity-light-minimal.svg">
 </picture>
 
 <div align="center">
@@ -23,9 +23,9 @@ I design and build web applications that connect real-world problems with usable
 ## Selected projects
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/selected-work-light.svg">
-  <img width="900" alt="Selected projects: WordPing, UZEX Observatory and IoT Monitoring" src="./assets/selected-work-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-dark-minimal.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/selected-work-light-minimal.svg">
+  <img width="900" alt="Selected projects: WordPing, UZEX Observatory and IoT Monitoring" src="./assets/selected-work-light-minimal.svg">
 </picture>
 
 **[WordPing ↗](https://github.com/XayrulloWeb/WordPing)**  
